@@ -1,0 +1,80 @@
+NOTICE
+======
+
+This repository is an unofficial study companion to the book
+
+    Deep Learning with PyTorch
+    by Eli Stevens, Luca Antiga and Thomas Viehmann
+    Manning Publications, 2020, ISBN 9781617295263
+    https://www.manning.com/books/deep-learning-with-pytorch
+
+It is not affiliated with, endorsed by or sponsored by the authors or Manning
+Publications. It contains no text, figures or other content of the book apart
+from short references to section titles; please buy the book to study it.
+
+
+1. Original work (MIT License, see LICENSE)
+-------------------------------------------
+Copyright (c) 2026 Kumail Naqvi. This includes, among others: the synthetic
+dataset generators (common/cifar.py, common/datasets_p1.py,
+common/luna_synthetic.py), the MetaImage reader/writer, the U-Net
+implementation in common/luna_models.py, run_all.py, the chapter READMEs, the
+updates for PyTorch 2.x, and the demonstration scripts written for this
+repository.
+
+
+2. Code adapted from the book's listings
+----------------------------------------
+Many functions and classes follow the code listings of the book and its
+official repository, https://github.com/deep-learning-with-pytorch/dlwpt-code
+(for example getCandidateInfoList, Ct, getRawCandidate, getCtAugmentedCandidate,
+LunaDataset, LunaModel, UNetWrapper, SegmentationAugmentation, the training
+applications, diceLoss, NoduleAnalysisApp and the request-batching ModelRunner).
+That repository does not state a license. The adapted portions remain
+Copyright (c) 2020 Eli Stevens, Luca Antiga, Thomas Viehmann and Manning
+Publications, and are NOT covered by the MIT License above. They are included
+here for educational purposes, with credit to the authors. If you are a rights
+holder and want something changed or removed, please open an issue.
+
+
+3. Third-party code
+-------------------
+ResNetBlock and ResNetGenerator (Chapter_02_Pretrained_Networks/
+03_cyclegan_horse_to_zebra.py) come, via the book, from
+https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix, under this license:
+
+    Copyright (c) 2017, Jun-Yan Zhu and Taesung Park
+    All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+    AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+    IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+    ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+    LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+    CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+    SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+    INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+    CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+    ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+    POSSIBILITY OF SUCH DAMAGE.
+
+
+4. Data and weights (not included in this repository)
+-----------------------------------------------------
+* The excerpt of "Pride and Prejudice" by Jane Austen in
+  common/datasets_p1.py is in the public domain.
+* CIFAR-10, the UCI Wine Quality and Bike Sharing datasets, the LUNA 2016
+  data, pretrained torchvision weights and the horse2zebra weights are NOT
+  included. The scripts generate synthetic stand-ins by default and download
+  the real files only when asked; those files are subject to their own
+  licenses and terms of use.

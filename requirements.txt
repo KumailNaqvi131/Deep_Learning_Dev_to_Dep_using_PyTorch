@@ -1,0 +1,17 @@
+# Core: needed by every chapter
+torch>=2.2
+torchvision>=0.17
+numpy
+pillow
+
+# Optional: scripts skip these features (with a message) if they are missing
+matplotlib             # plots (Ch. 4-8, 12, 14)
+pandas                 # nicer tables (Ch. 4)
+h5py                   # Ch. 3 HDF5 serialization
+tensorboard            # Ch. 11-14 training curves
+scipy                  # Ch. 14 grouping voxels (a pure-NumPy fallback is included)
+SimpleITK              # Ch. 10-14 reading .mhd CT files (a pure-NumPy reader is included)
+flask                  # Ch. 15 web service
+onnx                   # Ch. 15 ONNX export
+onnxscript             # Ch. 15 ONNX export (needed by torch.onnx in PyTorch 2.5+)
+onnxruntime            # Ch. 15 running the ONNX model

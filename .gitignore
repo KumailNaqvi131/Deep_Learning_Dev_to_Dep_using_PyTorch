@@ -1,0 +1,6 @@
+# generated datasets and script outputs (re-created automatically)
+data/
+**/outputs/
+runs/
+__pycache__/
+*.pyc
